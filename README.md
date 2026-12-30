@@ -1,2 +1,18 @@
 # math-assays
+
 The Cocoon Lab's Mathematics Explorations
+
+## Reproduce the experiments
+
+Browse the [assays](Assays/). Each starts with a question and records what the model assumes and what the proof establishes.
+
+With [Elan](https://github.com/leanprover/elan) installed, run these commands from the repository root. Elan selects the Lean release pinned in [lean-toolchain](lean-toolchain).
+
+```sh
+lean --version
+lake build
+```
+
+The project uses only the Lean distribution. Lake compiles every Lean module under `Assays/` and treats warnings as errors. To repeat diagnostics after a cached build, run `lake env lean -DwarningAsError=true` followed by the path to the source file.
+
+A successful build can still depend on axioms. Use `#print axioms` with a theorem name to inspect its dependencies.

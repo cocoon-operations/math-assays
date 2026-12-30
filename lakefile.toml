@@ -1,0 +1,8 @@
+name = "math-assays"
+version = "0.1.0"
+defaultTargets = ["Assays"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Assays"
+globs = ["Assays.+"]
