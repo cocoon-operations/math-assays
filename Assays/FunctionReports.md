@@ -125,3 +125,5 @@ The circuit interpretation, uniqueness by positive definiteness, extension to re
 ## Next question
 
 With only A’s load adjustable, can one additional edge reading distinguish all four lifts in every baseline class if neither of its comparators is allowed to be constant on the eight drives?
+
+[Follow-up experiment](LoadContrast.md) · The answer is no. One family survives all eligible edge queries. Comparing signed currents first changes the question and lets us read two successive drive rows.
