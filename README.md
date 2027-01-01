@@ -2,6 +2,8 @@
 
 The Cocoon Lab's Mathematics Explorations
 
+The owner works with ChatGPT (currently *Astra 6.3 Pro*) to turn mathematical questions into reproducible experiments. They explore examples, look for counterexamples and formalize claims in Lean. Review asks two questions. Does the proof check? Does the statement capture the original question?
+
 ## Research backlog
 
 The [source backlog](BACKLOG.md) lists papers awaiting comparison with assays and open questions. Each entry identifies the source version, the scope of the result and a first check.
