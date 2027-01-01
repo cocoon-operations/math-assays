@@ -2,7 +2,7 @@
 
 The Cocoon Lab's Mathematics Explorations
 
-Izzy and ChatGPT develop these assays together. Izzy proposed treating functions as vertices and asked how changing one conductor’s impedance affects the other two. ChatGPT constructed the [circuit example](Assays/FunctionReports.md), derived the rule for what the sensors can distinguish, wrote and tested the Lean proofs, and compiled the research backlog.
+Izzy and ChatGPT develop these assays together. Izzy proposed treating functions as vertices and asked how changing one conductor’s impedance affects the other two. ChatGPT constructed the [circuit example](Assays/FunctionReports.md), derived the rule for what the sensors can distinguish, wrote and tested the Lean proofs, and compiled the research backlog. Until the next model release, the assumed ChatGPT model for this project is *Astra 6.3 Pro*.
 
 ## Research backlog
 
