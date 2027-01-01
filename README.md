@@ -2,6 +2,8 @@
 
 The Cocoon Lab's Mathematics Explorations
 
+Izzy and ChatGPT develop these assays together. Izzy proposed treating functions as vertices and asked how changing one conductor’s impedance affects the other two. ChatGPT constructed the [circuit example](Assays/FunctionReports.md), derived the rule for what the sensors can distinguish, wrote and tested the Lean proofs, and compiled the research backlog.
+
 ## Research backlog
 
 The [source backlog](BACKLOG.md) lists papers awaiting comparison with assays and open questions. Each entry identifies the source version, the scope of the result and a first check.
