@@ -1,3 +1,6 @@
 /.lake/
 *.olean
 .DS_Store
+__pycache__/
+/Assays/Gauss/results/
+/Assays/Prime/prime-analysis/
