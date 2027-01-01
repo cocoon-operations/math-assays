@@ -2,6 +2,10 @@
 
 The Cocoon Lab's Mathematics Explorations
 
+## Research backlog
+
+The [source backlog](BACKLOG.md) lists papers awaiting comparison with assays and open questions. Each entry identifies the source version, the scope of the result and a first check.
+
 ## Reproduce the experiments
 
 Browse the [assays](Assays/). Each starts with a question and records what the model assumes and what the proof establishes.
