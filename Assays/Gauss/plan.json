@@ -1,0 +1,10 @@
+{
+  "radii": [64, 128, 256, 512, 1024, 2048, 4096],
+  "centers": ["integer", "half_shell", "square_lock"],
+  "width_powers": ["0", "1/8", "1/4", "3/8"],
+  "cutoff_factors": ["1", "1/2"],
+  "masks": ["all", "remove_squares"],
+  "left_fractions": ["0", "1/2", "1"],
+  "checks": ["geometry", "rotation", "thresholds"],
+  "precision": 48
+}
